@@ -1,3 +1,5 @@
+
+
 # README
 
 This is the repo that goes along with my Fullstack E-Commerce app tutorial. Check it out here https://youtu.be/hURUMwdCWuI?si=YxSO5hpRAESz6rEU
@@ -17,4 +19,4 @@ Locally we use sqlite3 as our database. This is already set up for you. In produ
 run `bin/rails db:migrate` to create the tables
 
 * Deployment instructions
-We deploy on Render create a free account here render.com
+We deploy on Render. Create a free account here: render.com
